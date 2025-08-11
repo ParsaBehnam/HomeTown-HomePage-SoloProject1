@@ -96,7 +96,7 @@ body {
     border-radius:50%;
 } */
 
-img {
+.activity-sec-img {
     width:180px;
     height: 180px;
     border-radius:50%;
@@ -114,3 +114,32 @@ p {
     font-weight: 400;
     text-shadow: 0 0 5px black;
 }
+
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around; 
+    text-align: center;
+    background: #ccc9dc;
+    color: #2b2839;
+    border-bottom: 10px solid #0c1821;
+    border-radius:10px;
+    line-height :50px;
+        
+    
+}
+
+
+    .card:hover {
+        background-color: #9C2E35; 
+        transform: scale(1.05);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+        color:white;
+    }
