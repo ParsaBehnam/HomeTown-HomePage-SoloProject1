@@ -1,15 +1,25 @@
 body {
     margin: 0;
     text-align:center;
+    font-family: "Cormorant Garamond", serif;
+
 
 }
 
+.cormorant-garamond-<uniquifier> {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 700px;
+  font-style: normal;
+}
+
 #hero {
-    width:720px;
+    width:1200px;
     height:343px;
     background-image:url("./img/tehran.png");
     background-size: cover;
     margin:0 auto;
+    padding: 10px 0 100px 0;
 
 }
 
@@ -20,7 +30,7 @@ body {
 }
 
 #visit-txt {
-    background-color: #0c1821;
+    background-color:#0c1821;
     color:#ccc9dc;
     padding:5px 12px;
     border-radius:6px;
@@ -38,8 +48,69 @@ body {
 }
   
 #activity-section {
-    width:720px;
-    height: 378px;
+    width:1200px;
+    height: 450px;
     margin:0 auto;
     background-color:#1b2a41;
+}
+
+#activity-title {
+    margin-top:0;
+    color:#efeaea;
+    padding-top :10px;
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+#hover-text {
+    color:#ccc9dc;
+    margin-top:5px;
+    text-shadow: 0 0 5px black;
+}
+
+.carpet-crop { 
+    text-align: center;
+    padding:0;
+    box-sizing: content-box;
+    color: #ccc9dc;
+    text-shadow:0 0 5px black;
+
+}
+#carpet-section {
+    margin-top:15px;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width:100%;
+    flex-wrap: nowrap;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+/* .carpet {
+    background-image: url("./img/carpet.png");
+  331.500  background-size: cover;
+    width:120px;
+    height: 120px;
+    border-radius:50%;
+} */
+
+img {
+    width:180px;
+    height: 180px;
+    border-radius:50%;
+}
+
+
+h4 {
+    font-size:25px;
+    font-weight: 700;
+    text-shadow: 0 0 5px black;
+}
+
+p {
+    font-size:25px;
+    font-weight: 400;
+    text-shadow: 0 0 5px black;
 }
